@@ -379,20 +379,6 @@ def bursting():
                                "SwarmBurst: agente que faz cloud bursting do on-premises para a AWS e volta"))
 
 
-# ------------------------------------------------------------------ jogo da velha (peças)
-
-def pecas():
-    tile = (f'<rect x="2" y="2" width="96" height="96" rx="16" fill="#0f1b33" stroke="{LINHA}" stroke-width="2"/>')
-    vazio = tile + (f'<path d="M50 40 V60 M40 50 H60" stroke="#24406b" stroke-width="3" stroke-linecap="round">'
-                    f'<animate attributeName="stroke" values="#24406b;{CIANO};#24406b" dur="2.4s" repeatCount="indefinite"/></path>')
-    x = tile + (f'<path d="M32 32 L68 68 M68 32 L32 68" stroke="{CIANO}" stroke-width="9" stroke-linecap="round" '
-                f'stroke-dasharray="51" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="51;0" dur=".5s"/></path>')
-    o = tile + (f'<circle cx="50" cy="50" r="20" fill="none" stroke="{AWS}" stroke-width="9" stroke-dasharray="126" '
-                f'stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="126;0" dur=".6s"/></circle>')
-    for nome, corpo, rot in (("vazio", vazio, "casa vazia"), ("x", x, "X"), ("o", o, "O")):
-        salvar(f"velha/{nome}.svg", svg(100, 100, corpo, rot))
-
-
 # ------------------------------------------------------------------ rodapé
 
 def rodape():
@@ -415,6 +401,5 @@ if __name__ == "__main__":
         pipeline(tema)
     terminal()
     bursting()
-    pecas()
     rodape()
     print("SVGs gerados em", ASSETS)

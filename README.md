@@ -32,7 +32,6 @@
 
 Este perfil também é infra como código:
 
-- o jogo da velha lá embaixo roda em **GitHub Actions**: cada jogada é uma issue, um bot **minimax** em JavaScript ([`velha/jogo.mjs`](velha/jogo.mjs)) responde e faz commit no README, com retry quando duas pessoas jogam ao mesmo tempo ([`velha.yml`](.github/workflows/velha.yml));
 - o cartão de atividade vem da **GraphQL do GitHub** ([`scripts/atividade.py`](scripts/atividade.py)) e é publicado num cron junto com a cobrinha ([`atividade.yml`](.github/workflows/atividade.yml));
 - as animações são SVG puro gerado por [`scripts/gen_svgs.py`](scripts/gen_svgs.py), sem imagem nem GIF.
 
@@ -57,8 +56,6 @@ Hi, I'm **Marcos**, a **Java developer moving deeper into Cloud & DevOps**, base
 - **Infra**: Docker, Linux servers / VPS, deployment support and application monitoring, Git version control.
 - **Cloud**: Oracle Cloud Infrastructure Foundations Associate (2026), AWS Academy Cloud Foundations; currently preparing for **AWS Solutions Architect – Associate**.
 - **SwarmBurst** (final project): an on-premises agent that bursts to AWS when local load spikes and scales back when it calms down.
-
-Scroll down and play tic-tac-toe against my bot. Every move is a GitHub issue handled by GitHub Actions.
 
 </details>
 
@@ -102,30 +99,6 @@ Scroll down and play tic-tac-toe against my bot. Every move is a GitHub issue ha
 </picture>
 
 <p align="center"><sub>Cada etapa acende quando passa; o pontinho é o commit indo pra produção.</sub></p>
-
-## 🎮 Jogue comigo: jogo da velha contra meu bot
-
-<!-- VELHA:INICIO -->
-<p align="center"><b>Você é ❌. Clique numa casa vazia</b>, confirme a issue em <b>Create</b> e o bot responde ⭕ em uns 30 segundos.<br>
-<sub>O bot joga perfeito (minimax): o melhor que dá pra tirar dele é empate. · <i>You're ❌. Click a square and hit Create; the bot plays perfectly.</i></sub></p>
-
-<table align="center"><tr><td><a href="https://github.com/marcos1py/marcos1py/issues/new?title=velha%7C1&body=S%C3%B3%20clicar%20em%20**Create**%20%F0%9F%91%87%20%E2%80%94%20o%20bot%20joga%20em%20uns%2030%20segundos%20e%20atualiza%20o%20README.%0A%0AJust%20hit%20**Create**%20%E2%80%94%20the%20bot%20moves%20in%20~30s%20and%20updates%20the%20README."><img src="assets/velha/vazio.svg" width="72" alt="casa 1"></a></td><td><a href="https://github.com/marcos1py/marcos1py/issues/new?title=velha%7C2&body=S%C3%B3%20clicar%20em%20**Create**%20%F0%9F%91%87%20%E2%80%94%20o%20bot%20joga%20em%20uns%2030%20segundos%20e%20atualiza%20o%20README.%0A%0AJust%20hit%20**Create**%20%E2%80%94%20the%20bot%20moves%20in%20~30s%20and%20updates%20the%20README."><img src="assets/velha/vazio.svg" width="72" alt="casa 2"></a></td><td><a href="https://github.com/marcos1py/marcos1py/issues/new?title=velha%7C3&body=S%C3%B3%20clicar%20em%20**Create**%20%F0%9F%91%87%20%E2%80%94%20o%20bot%20joga%20em%20uns%2030%20segundos%20e%20atualiza%20o%20README.%0A%0AJust%20hit%20**Create**%20%E2%80%94%20the%20bot%20moves%20in%20~30s%20and%20updates%20the%20README."><img src="assets/velha/vazio.svg" width="72" alt="casa 3"></a></td></tr><tr><td><a href="https://github.com/marcos1py/marcos1py/issues/new?title=velha%7C4&body=S%C3%B3%20clicar%20em%20**Create**%20%F0%9F%91%87%20%E2%80%94%20o%20bot%20joga%20em%20uns%2030%20segundos%20e%20atualiza%20o%20README.%0A%0AJust%20hit%20**Create**%20%E2%80%94%20the%20bot%20moves%20in%20~30s%20and%20updates%20the%20README."><img src="assets/velha/vazio.svg" width="72" alt="casa 4"></a></td><td><a href="https://github.com/marcos1py/marcos1py/issues/new?title=velha%7C5&body=S%C3%B3%20clicar%20em%20**Create**%20%F0%9F%91%87%20%E2%80%94%20o%20bot%20joga%20em%20uns%2030%20segundos%20e%20atualiza%20o%20README.%0A%0AJust%20hit%20**Create**%20%E2%80%94%20the%20bot%20moves%20in%20~30s%20and%20updates%20the%20README."><img src="assets/velha/vazio.svg" width="72" alt="casa 5"></a></td><td><a href="https://github.com/marcos1py/marcos1py/issues/new?title=velha%7C6&body=S%C3%B3%20clicar%20em%20**Create**%20%F0%9F%91%87%20%E2%80%94%20o%20bot%20joga%20em%20uns%2030%20segundos%20e%20atualiza%20o%20README.%0A%0AJust%20hit%20**Create**%20%E2%80%94%20the%20bot%20moves%20in%20~30s%20and%20updates%20the%20README."><img src="assets/velha/vazio.svg" width="72" alt="casa 6"></a></td></tr><tr><td><a href="https://github.com/marcos1py/marcos1py/issues/new?title=velha%7C7&body=S%C3%B3%20clicar%20em%20**Create**%20%F0%9F%91%87%20%E2%80%94%20o%20bot%20joga%20em%20uns%2030%20segundos%20e%20atualiza%20o%20README.%0A%0AJust%20hit%20**Create**%20%E2%80%94%20the%20bot%20moves%20in%20~30s%20and%20updates%20the%20README."><img src="assets/velha/vazio.svg" width="72" alt="casa 7"></a></td><td><a href="https://github.com/marcos1py/marcos1py/issues/new?title=velha%7C8&body=S%C3%B3%20clicar%20em%20**Create**%20%F0%9F%91%87%20%E2%80%94%20o%20bot%20joga%20em%20uns%2030%20segundos%20e%20atualiza%20o%20README.%0A%0AJust%20hit%20**Create**%20%E2%80%94%20the%20bot%20moves%20in%20~30s%20and%20updates%20the%20README."><img src="assets/velha/vazio.svg" width="72" alt="casa 8"></a></td><td><a href="https://github.com/marcos1py/marcos1py/issues/new?title=velha%7C9&body=S%C3%B3%20clicar%20em%20**Create**%20%F0%9F%91%87%20%E2%80%94%20o%20bot%20joga%20em%20uns%2030%20segundos%20e%20atualiza%20o%20README.%0A%0AJust%20hit%20**Create**%20%E2%80%94%20the%20bot%20moves%20in%20~30s%20and%20updates%20the%20README."><img src="assets/velha/vazio.svg" width="72" alt="casa 9"></a></td></tr></table>
-
-<p align="center">
-<img src="https://img.shields.io/badge/humanos-0-22c55e?style=for-the-badge" alt="humanos: 0">
-<img src="https://img.shields.io/badge/empates-0-30363d?style=for-the-badge" alt="empates: 0">
-<img src="https://img.shields.io/badge/bot-0-ff9900?style=for-the-badge" alt="bot: 0">
-</p>
-
-<details><summary>🏅 Ranking · últimas jogadas</summary>
-
-**Top jogadores:** ninguém ainda — seja o primeiro!
-
-- nenhuma jogada ainda
-
-<sub>0 jogadas no total.</sub>
-</details>
-<!-- VELHA:FIM -->
 
 ## 🛠 Stack
 
