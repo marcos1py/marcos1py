@@ -38,8 +38,7 @@ jobs:
             sleep $((RANDOM % 5 + 1))
           done
           if [ "$salvo" != 1 ]; then
-            printf 'Muita gente jogando ao mesmo tempo e a jogada não foi salva 😅 Tenta de novo pelo tabuleiro.
-' > resposta.md
+            echo 'Muita gente jogando ao mesmo tempo e a jogada não foi salva 😅 Tenta de novo pelo tabuleiro.' > resposta.md
           fi
 
       - name: Responder e fechar a issue
